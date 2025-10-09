@@ -1,4 +1,5 @@
 "use client";
+/* eslint-disable react/no-unescaped-entities */
 // @flow strict
 
 import { useEffect, useState } from "react";
@@ -131,31 +132,31 @@ function HeroSection() {
               </div>
 
               <div className="ml-4 lg:ml-8 text-white">
-                name: <span className="text-amber-300">'Surendra Reddy Erusu'</span>,
+                name: <span className="text-amber-300">&apos;Surendra Reddy Erusu&apos;</span>,
               </div>
-              
+
               <div className="ml-4 lg:ml-8 text-white">
-                title: <span className="text-amber-300">'Software Engineer'</span>,
+                title: <span className="text-amber-300">&apos;Software Engineer&apos;</span>,
               </div>
 
               <div className="ml-4 lg:ml-8 text-white">stack: {"{"}</div>
 
               <div className="ml-8 lg:ml-16 text-white">
-                backend: <span className="text-amber-300">['Java', 'Spring Boot', 'PostgreSQL']</span>,
+                backend: <span className="text-amber-300">[&apos;Java&apos;, &apos;Spring Boot&apos;, &apos;PostgreSQL&apos;]</span>,
               </div>
               <div className="ml-8 lg:ml-16 text-white">
-                frontend: <span className="text-amber-300">['React.js', 'TypeScript', 'HTML5', 'CSS3']</span>,
+                frontend: <span className="text-amber-300">[&apos;React.js&apos;, &apos;TypeScript&apos;, &apos;HTML5&apos;, &apos;CSS3&apos;]</span>,
               </div>
               <div className="ml-8 lg:ml-16 text-white">
-                mobile: <span className="text-amber-300">['Swift', 'SwiftUI']</span>,
+                mobile: <span className="text-amber-300">[&apos;Swift&apos;, &apos;SwiftUI&apos;]</span>,
               </div>
               <div className="ml-8 lg:ml-16 text-white">
-                devops: <span className="text-amber-300">['Docker', 'Kubernetes', 'AWS', 'CI/CD']</span>,
+                devops: <span className="text-amber-300">[&apos;Docker&apos;, &apos;Kubernetes&apos;, &apos;AWS&apos;, &apos;CI/CD&apos;]</span>,
               </div>
               <div className="ml-8 lg:ml-16 text-white">
                 motto:{" "}
                 <span className="text-amber-300">
-                  'Clean code ✨, scalable systems ⚙️, continuous learning 📚'
+                  &apos;Clean code ✨, scalable systems ⚙️, continuous learning 📚&apos;
                 </span>,
               </div>
 
