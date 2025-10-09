@@ -90,9 +90,9 @@ Create an .env.local file (use .env.example as reference):
 
 env
 Copy code
-NEXT_PUBLIC_EMAILJS_SERVICE_ID=service_7h5g38n
-NEXT_PUBLIC_EMAILJS_TEMPLATE_ID=template_k7qo1pu
-NEXT_PUBLIC_EMAILJS_PUBLIC_KEY=dET4kkrMaBmhiMB3L
+NEXT_PUBLIC_EMAILJS_SERVICE_ID
+NEXT_PUBLIC_EMAILJS_TEMPLATE_ID
+NEXT_PUBLIC_EMAILJS_PUBLIC_KEY
 🧠 Customize Personal Data
 Edit your data inside:
 
