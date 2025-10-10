@@ -89,14 +89,13 @@ Access at: http://localhost:3000
 Create an .env.local file (use .env.example as reference):
 
 env
-Copy code
-<<<<<<< HEAD
+
 NEXT_PUBLIC_EMAILJS_SERVICE_ID
 NEXT_PUBLIC_EMAILJS_TEMPLATE_ID
 NEXT_PUBLIC_EMAILJS_PUBLIC_KEY
 =======
 
->>>>>>> e35ee2a (Fix apostrophe issues for Vercel build)
+
 🧠 Customize Personal Data
 Edit your data inside:
 
