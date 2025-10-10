@@ -153,36 +153,5 @@ sharp	Image optimization
 sass	Styling helper
 react-google-recaptcha	Contact form security
 
-💡 Troubleshooting
-If you see:
-
-kotlin
-Copy code
-'next' is not recognized as an internal or external command
-Run:
-
-bash
-Copy code
-npm install -g next
-Then start again:
-
-bash
-Copy code
-npm run dev
-🧠 Git Commands for Updates
-After making local changes:
-
-bash
-Copy code
-git pull origin main
-git add .
-git commit -m "Updated portfolio"
-git push origin main
-Once you push, Vercel auto-deploys your updates 🎉
-
-🏁 Credits
-Created by Surendra Reddy Erusu
-💼 Software Engineer | Java | iOS | React | AWS | Distributed Systems
-📫 LinkedIn · GitHub · LeetCode
 
 “Clean code ✨, scalable systems ⚙️, and continuous learning 📚.”
