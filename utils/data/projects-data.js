@@ -23,13 +23,39 @@ export const projectsData = [
     },
     {
       id: 3,
-      name: "Cuse Alumni Groves — Alumni Networking Platform",
-      tools: ["React.js", "Node.js", "AWS Lambda", "PostgreSQL", "API Gateway"],
-      role: "Graduate Project · Syracuse University",
+      name: "Social Media Web Application",
+      role: "Object-Oriented Design · Syracuse University",
+      tools: [
+        "Python", "Django", "MySQL", "Docker",
+        "Flask Microservices", "HTML", "CSS", "JavaScript",
+        "OOP", "MVC", "Agile", "Git"
+      ],
       code: "",
       demo: "",
       description:
-        "Developed a serverless alumni networking platform for Syracuse University using React.js, Node.js, and AWS Lambda. Implemented alumni profiles, event management, and messaging features with PostgreSQL and AWS API Gateway, enabling scalable, real-time interactions for students and alumni."
+        "Built an enterprise-grade internal social media platform using Django, MySQL, and Docker to enhance document collaboration and knowledge sharing by 45%. Applied OOP principles and MVC architecture, integrating Flask microservices to achieve a 40% improvement in API response time and a 35% increase in query efficiency."
+    },
+    {
+      id: 4,
+      name: "Sarcasm Detection (NLP)",
+      role: "Applied Natural Language Processing · Syracuse University (Fall 2024)",
+      tools: [
+        "Python",
+        "NLP Preprocessing (tokenization, padding, lemmatization, stopwords)",
+        "GloVe Word Embeddings (100d)",
+        "LightGBM",
+        "RNN / LSTM / GRU",
+        "Bidirectional LSTM",
+        "BERT (Transformer)",
+        "SHAP Explainability",
+        "Model Evaluation (Precision/Recall/F1, Confusion Matrix)"
+      ],
+      code: "",
+      demo: "",
+      description:
+        "Built an end-to-end sarcasm detection pipeline and interactive app using 53,418 labeled news headlines. Cleaned and standardized text (URL/emoji/punctuation removal, normalized spaces, lemmatization, stopword filtering), then benchmarked multiple models (LightGBM, RNN, LSTM, GRU, BiLSTM, BERT), achieving up to 98% test accuracy with BERT and 91% with LSTM/GRU. Delivered an explainable UI that combines Transformer + LSTM predictions and uses SHAP to highlight word-level contributions for transparent, real-time sarcasm classification."
     }
+    
+    
   ];
   
